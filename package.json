@@ -1,0 +1,14 @@
+{
+  "name": "whisk-api-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Serveur HTTP pour l'API Whisk de Google",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@rohitaryal/whisk-api": "latest"
+  }
+}
